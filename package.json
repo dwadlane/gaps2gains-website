@@ -1,0 +1,1 @@
+{"name":"gaps2gains-site","private":true,"type":"module","engines":{"node":">=22.13"},"scripts":{"build":"node scripts/build.mjs","test":"node --test tests/*.test.mjs","dev":"npm run build && node scripts/dev.mjs","serve":"node scripts/dev.mjs"}}

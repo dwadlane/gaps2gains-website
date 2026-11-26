@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Free Assessment | Gaps2Gains</title>
+<meta name="description" content="A Free Assessment: 14 questions, about 3 minutes. See where AI and better processes could help your business most, with a first step for each.">
+<link rel="canonical" href="https://gaps2gains.com/gapcheck">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/comic/comic.css?v=135">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="pipe-progress" aria-hidden="true"><i></i></div>
+<header class="site-head">
+  <div class="wrap">
+    <a class="logo" href="/" aria-label="Gaps2Gains home"><span>Gaps<sup>2</sup>Gains</span></a>
+    <p class="nav-tag" aria-hidden="true">Find. Fix. Gain.</p>
+    <button class="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav class="nav" id="nav" aria-label="Main">
+      <a href="/">Home</a>
+      <a href="/about">About</a>
+      <a href="/case-studies">Case Studies</a>
+      <a class="call-link" href="/call">Contact</a>
+      <a class="btn btn-gold" href="/free-assessment" aria-current="page">Free Assessment <span class="arrow">&rarr;</span></a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<section class="on-blue page-hero" style="padding-bottom:150px">
+  <div class="rays" aria-hidden="true"></div><div class="halftone" aria-hidden="true"></div>
+  <div class="wrap center" style="position:relative;z-index:2">
+    <span class="eyebrow">Step 1 of 5 &middot; Free</span>
+    <h1 class="ink-title fa-title">Your Free <span class="gold">Assessment</span></h1>
+    <p class="script fa-script" style="margin:.2em 0 .6em">We call it the GapCheck.</p>
+    <p class="lede">Before anyone fixes anything, find out what actually needs attention.</p>
+  </div>
+</section>
+
+<section style="margin-top:-110px;position:relative;z-index:3;padding-bottom:90px">
+  <div class="wrap gc">
+    <div class="panel gc-shell" id="gc" aria-live="polite">
+      <!-- intro -->
+      <div data-view="intro" hidden>
+        <span class="gc-area">What you get</span>
+        <h2 class="gc-q">Your business, scored across seven areas where time and money might be leaking.</h2>
+        <div class="meter" aria-hidden="true"><i><b style="width:100%"></b></i><i><b style="width:100%"></b></i><i><b style="width:100%"></b></i><i><b style="width:100%"></b></i><i><b style="width:100%"></b></i><i><b style="width:100%"></b></i><i><b style="width:100%"></b></i></div>
+        <p class="gc-areas-line" style="font-weight:700;margin:.2em 0 1em;text-align:center">Inquiry response &middot; Sales follow-through &middot; Admin workload &middot; Business visibility &middot; Ownership and handoffs &middot; Team adoption &middot; Measuring the return</p>
+        <ul class="status-list" style="margin-bottom:1.4em">
+          <li><span class="pill live">1</span>Your score out of 100, on screen the moment you finish.</li>
+          <li><span class="pill live">2</span>The two gaps to look at first, with the answers that point to them.</li>
+          <li><span class="pill live">3</span>A first move for each one you can try this week, with or without me.</li>
+        </ul>
+        <div class="btn-row"><button class="btn btn-gold" data-start>Start the Free Assessment <span class="arrow">&rarr;</span></button></div>
+      </div>
+      <!-- questions -->
+      <div data-view="q">
+        <div class="meter" data-meter aria-hidden="true"></div>
+        <div class="gc-meta"><span data-qcount></span><span data-left></span></div>
+        <span class="gc-area" data-area></span>
+        <h2 class="gc-q" data-q tabindex="-1"></h2>
+        <div class="gc-opts" data-opts role="group" aria-label="Choose one answer"></div>
+        <div class="gc-nav"><button class="btn" data-back>&larr; Back</button><button class="btn btn-gold" data-next disabled>Next <span class="arrow">&rarr;</span></button></div>
+      </div>
+      <!-- One light qualification question, using the same quiz cards. -->
+      <div data-view="fit" hidden>
+        <div class="gc-meta"><span>Questions complete</span><span>One quick detail</span></div>
+        <span class="gc-area">About you</span>
+        <h2 class="gc-q" data-role-title tabindex="-1">What's your role in the business?</h2>
+        <p class="fine">This helps me understand who's answering. It doesn't change your score.</p>
+        <div class="gc-opts" data-role-opts role="group" aria-label="Your role in the business"></div>
+        <div class="gc-nav"><button type="button" class="btn" data-back-fit>&larr; Back</button><button type="button" class="btn btn-gold" data-role-next disabled>Next <span class="arrow">&rarr;</span></button></div>
+      </div>
+      <!-- contact -->
+      <form data-view="contact" hidden class="gc-form" novalidate>
+        <span class="gc-area">Last step</span>
+        <h2 class="gc-q">Your result is ready.</h2>
+        <p class="fine" style="margin:-.4em 0 1em">Add your name and email to see it here. I may follow up about your answers. No newsletter, no purchase.</p>
+        <div class="gc-fields">
+          <label class="gc-field"><span>Name</span><input name="name" autocomplete="name" maxlength="120" required></label>
+          <label class="gc-field"><span>Work email</span><input name="email" type="email" autocomplete="email" maxlength="200" required></label>
+          <label class="gc-field full"><span>Company <em>Optional</em></span><input name="company" autocomplete="organization" maxlength="200"></label>
+          <label class="hp" aria-hidden="true">Website<input name="website" tabindex="-1" autocomplete="off"></label>
+          <label class="gc-check full"><input type="checkbox" name="consent" required><span>I agree to the <a href="/privacy" target="_blank" rel="noopener">Privacy Notice</a> and follow-up about my assessment.</span></label>
+        </div>
+        <p class="gc-error" role="alert" data-error></p>
+        <div class="gc-nav"><button type="button" class="btn" data-back-contact>&larr; Back</button><button class="btn btn-gold" type="submit">Show my result <span class="arrow">&rarr;</span></button></div>
+      </form>
+      <!-- result -->
+      <div data-view="result" hidden></div>
+    </div>
+
+    <div class="gc-why">
+      <div class="panel reveal"><h3>Why it helps</h3><p>Most owners can feel the leak but can't point to it. This turns a vague feeling into two named gaps you can act on.</p></div>
+      <div class="panel reveal d1"><h3>Why it's free</h3><p>A price before a proper look is a guess with your money. This is the look before anyone talks money.</p></div>
+      <div class="panel reveal d2"><h3>What happens next</h3><p>Your answers come straight to me, so if we ever talk I already know the picture. Want to walk through your result? Book a free 15-minute call.</p></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site-foot">
+    <div class="wrap foot-grid">
+    <div><a class="logo" href="/"><span>Gaps<sup>2</sup>Gains</span></a></div>
+    <nav aria-label="Footer"><a href="/free-assessment">Free Assessment</a><a href="/case-studies">Case Studies</a><a href="/about">About</a><a href="/call">Contact</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a></nav>
+    <p class="fine foot-legal">&copy; <span data-year>2026</span> Dwad Lane.</p>
+  </div>
+</footer>
+<script src="/assets/comic/comic.js?v=50" defer></script>
+<script type="module" src="/assets/comic/gapcheck-page.js?v=44"></script>
+</body>
+</html>

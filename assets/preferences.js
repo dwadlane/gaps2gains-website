@@ -1,0 +1,2 @@
+// Apply preferences before paint. Light-first; preserve an explicit visitor theme choice.
+(function(){const r=document.documentElement;const system='light';try{const t=localStorage.getItem("g2g-theme");r.dataset.theme=["light","dark"].includes(t)?t:system;const s=Math.min(1.5,Math.max(.9,parseFloat(localStorage.getItem("g2g-scale"))||1.1));r.style.setProperty("--text-scale",String(s))}catch{r.dataset.theme=system}})();
